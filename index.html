@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102a22">
+<title>高雄果嶺秘境｜GREEN QUEST</title>
+<style>
+:root{color-scheme:dark;--night:#102a22;--panel:#19392e;--line:#3e5d4d;--ink:#f9f4dd;--muted:#ccdac6;--gold:#f1ce82;--paper:#f5ead0;--dark:#19382d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--night);font:1rem/1.65 system-ui,"Microsoft JhengHei",sans-serif}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:.6rem .95rem;background:#254638;color:var(--ink);font-weight:650}button:hover{border-color:var(--gold)}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid #f1ad48;outline-offset:3px}button.primary{background:var(--gold);color:#242818;border-color:transparent}.shell{max-width:768px;margin:auto;padding:0 clamp(12px,4vw,28px)}header{border-bottom:1px solid var(--line)}header .shell{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:.9rem;color:var(--gold);font-weight:800;letter-spacing:.15em}.tag{font-size:.84rem;color:var(--muted)}main{padding-block:24px 42px!important}.scene{height:clamp(155px,39vw,278px);position:relative;overflow:hidden;border-radius:16px 16px 0 0;background:linear-gradient(145deg,#305d53,#91a881 69%,#e7cc8a)}.scene:before{content:"";position:absolute;inset:16% 12% auto auto;border-radius:50%;background:#f7dc93;width:clamp(58px,14vw,112px);aspect-ratio:1}.hill{position:absolute;inset:auto -8% -68% -34%;height:145%;border-radius:50%;transform:rotate(10deg);background:#368165}.hill.two{inset:auto -43% -99% -3%;height:173%;transform:rotate(-13deg);background:#245341}.hill.three{inset:auto -28% -130% -20%;height:171%;background:#163a2c}.trail{position:absolute;inset:58% 24% 0 20%;clip-path:polygon(55% 0,61% 0,48% 30%,64% 59%,96% 100%,70% 100%,43% 62%,36% 30%);background:#c3b581}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(15px,4vw,29px);box-shadow:0 14px 34px #081a1644}.scene+.card{border-radius:0 0 16px 16px}.eyebrow{color:var(--gold);letter-spacing:.12em;font-weight:750;font-size:.88rem;margin:0}h1,h2,h3,p{margin-top:0}h1,h2{line-height:1.24;letter-spacing:.025em;overflow-wrap:anywhere}h1{font-size:clamp(2rem,7vw,3.55rem);margin:.28em 0}h2{font-size:clamp(1.55rem,5vw,2.15rem);margin:.3em 0 .55em}h3{margin-bottom:.45rem}.muted,footer{color:var(--muted)}footer{font-size:.88rem;padding:16px 0 30px;display:flex;justify-content:space-between;align-items:center;gap:10px}.fields,.choices,.stats,.nav{display:grid;gap:10px}.fields,.choices,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.fields{margin:18px 0}.fields label,.entry label{display:grid;gap:4px;color:var(--muted)}input{width:100%;min-height:48px;padding:.6rem .75rem;border:1px solid #688376;border-radius:8px;background:#102a22;color:var(--ink)}.entry{display:grid;gap:10px;max-width:340px}.rules{font-size:.9rem;margin:12px 0 0}.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 9px;gap:6px}.stat,.seal{background:#18352a;border:1px solid var(--line);border-radius:8px;text-align:center;padding:6px;line-height:1.4}.stat small{display:block;color:var(--muted);font-size:.85rem}.stat strong{font-variant-numeric:tabular-nums;color:var(--gold)}.nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:0 0 16px;padding:0;list-style:none}.seal[aria-current]{border-color:var(--gold)}.seal.done{color:var(--gold)}.clue{background:var(--paper);color:var(--dark);border-radius:10px;padding:12px 15px;margin:0 0 16px}.clue p:last-child{margin-bottom:0}.label{color:#4e5e3d;font-weight:750;font-size:.86rem;letter-spacing:.04em}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.feedback,.hint-note{margin:10px 0 0;color:var(--gold);overflow-wrap:anywhere}.feedback:empty,.hint-note:empty{margin:0}.tile-board{max-width:430px;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:12px 0}.tile{position:relative;aspect-ratio:1;padding:0;border-radius:5px;overflow:hidden;background-size:300% 300%;border:2px solid transparent}.tile[aria-pressed=true]{border-color:#f5ce72;box-shadow:inset 0 0 0 2px #172f25}.tile span{position:absolute;bottom:2px;right:4px;background:#102a22;color:white;border-radius:4px;padding:0 4px;font-size:.8rem}.reference{margin:6px 0}.reference canvas{display:block;width:min(100%,190px);height:auto;border-radius:8px;margin:8px 0}.room{padding:20px 10px;background:linear-gradient(#315445 74%,#233d31 74%);border:1px solid var(--line);border-radius:10px}.object{display:grid;justify-items:center;gap:1px}.object span{font-size:1.5rem}.order{margin:0;padding:0;list-style:none;display:grid;gap:6px}.order li{display:grid;grid-template-columns:minmax(0,1fr) 46px 46px;align-items:center;gap:5px;background:#24473a;border-radius:8px;padding:5px 5px 5px 9px}.order button{padding:0}.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;text-align:center;max-width:420px;border-radius:8px;padding:5px;background:#52705a;margin:8px 0 12px}.map div{background:#264b3a;padding:9px 2px;min-height:49px;border-radius:4px;font-size:.86rem}.map .waypoint{background:var(--paper);color:var(--dark);font-weight:700}.directions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;max-width:420px}.directions button{padding:.4rem}.bird{max-width:240px;width:100%;height:auto;border-radius:10px;display:block;margin:0 0 14px}.treasure{font-size:3rem;line-height:1.2;margin:0 0 8px}.summary{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}.summary div{border:1px solid var(--line);padding:10px;border-radius:8px}.summary strong{display:block;color:var(--gold);font-size:1.4rem}.identity{overflow-wrap:anywhere}.quiet{background:transparent}
+</style>
+</head>
+<body>
+<header><div class="shell"><div class="brand">GREEN QUEST</div><div class="tag">果嶺時光探員</div></div></header>
+<main id="app" class="shell"></main>
+<div class="shell"><footer><span>高雄果嶺秘境 · 教學示範版</span><button id="restart" class="quiet" type="button" hidden>重新開始</button></footer></div>
+<noscript>請啟用 JavaScript 後再開啟遊戲。</noscript>
+<script>
+"use strict";
+
+// 教師可修改題目素材。歷史年份、研究室與路線皆為教學示範。
+const archive = [
+  {id:"farm", name:"鳳梨農場時期", clue:"早於球場成立"},
+  {id:"club", name:"球場成立", clue:"民國 50 年"},
+  {id:"expand", name:"球場擴建", clue:"民國 54 年"},
+  {id:"park", name:"自然公園開放", clue:"民國 114 年"}
+];
+const seals = ["N","A","T","U","R","E"];
+const stages = [
+  {title:"消失的創建年代", type:"年代鎖", hint:"民國年份加上 1911，就是西元年份。"},
+  {title:"破碎的果嶺地景", type:"圖片拼圖", hint:"從天空開始還原。日輪在右上，池塘位於中間。"},
+  {title:"研究室的秘密", type:"物件探索", hint:"先翻桌上的筆記，再找可以打開的長形收納物。"},
+  {title:"果嶺的時間線", type:"歷史排序", hint:"先放鳳梨農場，再把三張附有民國年份的卡片由小到大排列。"},
+  {title:"穿越林間步道", type:"方向鎖", hint:"北方在上。從入口走到湖畔的第一步是往東。"},
+  {title:"辨認樹梢訪客", type:"生態辨識", hint:"對照圖中的黃色身體，以及從眼睛向後延伸的黑色帶紋。"},
+  {title:"開啟時光寶盒", type:"英文密碼鎖", hint:"依第 1 關到第 6 關抄下六個字母，不需要重新排列。"}
+];
+const initialPuzzle = [4,0,2,7,6,3,1,8,5];
+const initialOrder = ["expand","park","farm","club"];
+const storageKey = "green-quest-kaohsiung-v1";
+const app = document.querySelector("#app");
+const restart = document.querySelector("#restart");
+let game = readSave();
+let selectedTile = null;
+let landscape;
+
+function readSave() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    return saved?.team && Number.isInteger(saved.step) && saved.step >= 0 && saved.step <= 7 ? saved : null;
+  } catch { return null; }
+}
+function save() {
+  try {
+    if (game) localStorage.setItem(storageKey, JSON.stringify(game));
+    else localStorage.removeItem(storageKey);
+  } catch { /* The current tab remains playable without storage. */ }
+}
+function elapsed() {
+  return Math.floor(Math.max(0, (game.finished ?? Date.now()) - game.started) / 1000);
+}
+function timeText() {
+  const n = elapsed();
+  return [Math.floor(n/60), n%60].map(part => String(part).padStart(2,"0")).join(":");
+}
+function score() {
+  return 100 - 5 * game.hints.length;
+}
+function normal(value) {
+  return value.trim().normalize("NFKC").toUpperCase();
+}
+function updateClock() {
+  const clock = document.querySelector("#clock");
+  if (clock) clock.textContent = timeText();
+}
+function say(message) {
+  document.querySelector("#feedback").textContent = message;
+}
+function focusHeading() {
+  const heading = app.querySelector("h1");
+  heading.focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+function entry(label, numeric = false) {
+  return `<form id="answer-form" class="entry"><label>${label}
+    <input id="answer" required maxlength="${numeric ? 4 : 6}" inputmode="${numeric ? "numeric" : "text"}" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+    <button class="primary">解鎖</button></form>`;
+}
+function verifyInput(answer) {
+  document.querySelector("#answer-form").addEventListener("submit", event => {
+    event.preventDefault();
+    if (normal(document.querySelector("#answer").value) === answer) advance();
+    else say("密碼不符，請再看看線索。");
+  });
+}
+function advance() {
+  game.step++;
+  if (game.step === 7) game.finished = Date.now();
+  selectedTile = null;
+  save();
+  render();
+  focusHeading();
+}
+function drawLandscape(canvas) {
+  const ctx = canvas.getContext("2d");
+  const sky = ctx.createLinearGradient(0,0,0,350);
+  sky.addColorStop(0,"#427e80");
+  sky.addColorStop(1,"#e8ce8c");
+  ctx.fillStyle = sky;
+  ctx.fillRect(0,0,480,480);
+  function oval(x,y,rx,ry,color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);
+    ctx.fill();
+  }
+  oval(399,73,39,39,"#ffdd83");
+  oval(110,310,285,156,"#4e826a");
+  oval(420,355,300,176,"#3b6e57");
+  oval(245,460,361,220,"#588453");
+  oval(248,289,83,27,"#92c5bb");
+  oval(248,292,60,12,"#aed5c6");
+  ctx.fillStyle = "#d3bb80";
+  ctx.beginPath();
+  ctx.moveTo(352,480);ctx.bezierCurveTo(364,405,192,378,235,317);
+  ctx.bezierCurveTo(168,387,298,426,274,480);ctx.fill();
+  for (const [x,y,s] of [[60,350,1],[130,337,.75],[62,425,1.22],[440,380,.9],[389,449,1.35],[314,358,.48]]) {
+    ctx.fillStyle = "#493e28";ctx.fillRect(x-4*s,y-36*s,8*s,36*s);
+    oval(x,y-46*s,22*s,37*s,"#194a3a");
+    oval(x-6*s,y-53*s,12*s,23*s,"#2d654c");
+  }
+}
+function drawBird() {
+  const canvas = document.querySelector("#bird");
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#d7dec0";
+  ctx.fillRect(0,0,320,170);
+  const ellipse = (x,y,rx,ry,angle,color) => {
+    ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,angle,0,Math.PI*2);ctx.fill();
+  };
+  ctx.strokeStyle="#655640";ctx.lineWidth=9;ctx.beginPath();ctx.moveTo(20,154);ctx.lineTo(299,127);ctx.stroke();
+  ctx.fillStyle="#8b632d";ctx.fillRect(145,115,4,26);ctx.fillRect(160,113,4,26);
+  ellipse(110,110,52,10,-.43,"#343827");
+  ellipse(151,89,53,34,-.37,"#edcb3e");
+  ellipse(136,88,37,13,-.32,"#363c28");
+  ellipse(181,65,31,26,0,"#f1d34c");
+  ellipse(178,64,29,6,-.09,"#302f25");
+  ellipse(194,63,3,3,0,"#fff2bd");
+  ctx.fillStyle="#a45049";ctx.beginPath();ctx.moveTo(207,63);ctx.lineTo(229,68);ctx.lineTo(207,75);ctx.fill();
+}
+function startScreen() {
+  app.innerHTML = `<div class="scene" aria-hidden="true"><div class="hill"></div><div class="hill two"></div><div class="hill three"></div><div class="trail"></div></div>
+    <section class="card"><p class="eyebrow">消失的時光寶盒</p><h1 tabindex="-1">高雄果嶺秘境</h1>
+    <p>研究員在果嶺發現一封舊信，以及一只上鎖的寶盒。循著信上的線索找回六枚時光印記，解開這片土地留下的秘密。</p>
+    <form id="start-form">
+      <div class="fields"><label>班級（選填）<input name="className" maxlength="20" placeholder="例如 802"></label>
+      <label>隊伍名稱<input name="team" maxlength="28" placeholder="例如 果嶺探險隊" required></label></div>
+      <button class="primary">出發探險</button>
+    </form><p class="rules muted">100 分起算。各關首次開啟提示扣 5 分，答錯可重試。</p></section>`;
+  document.querySelector("#start-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const team = data.get("team").trim();
+    if (!team) {
+      const field = event.currentTarget.elements.team;
+      field.value = "";
+      field.reportValidity();
+      return;
+    }
+    game = {team, className:data.get("className").trim(), started:Date.now(), step:0, hints:[],
+      puzzle:[...initialPuzzle], order:[...initialOrder], visited:[], directions:[]};
+    save();
+    render();
+    focusHeading();
+  });
+}
+function puzzleBoard() {
+  const board = document.querySelector("#tiles");
+  board.innerHTML = game.puzzle.map((piece,index) =>
+    `<button class="tile" type="button" data-tile="${index}" aria-label="位置 ${index+1}，碎片 ${initialPuzzle.indexOf(piece)+1}" aria-pressed="${index===selectedTile}" style="background-position:${piece%3*50}% ${Math.floor(piece/3)*50}%"><span>${initialPuzzle.indexOf(piece)+1}</span></button>`).join("");
+  for (const tile of board.children) tile.style.backgroundImage = `url(${landscape})`;
+}
+function renderOrder() {
+  document.querySelector("#order").innerHTML = game.order.map((id,index) => {
+    const item = archive.find(row => row.id === id);
+    return `<li><span>${item.name} <small class="muted">（${item.clue}）</small></span>
+      <button type="button" data-move="-1" data-id="${id}" aria-label="${item.name}往上移" ${index===0?"disabled":""}>↑</button>
+      <button type="button" data-move="1" data-id="${id}" aria-label="${item.name}往下移" ${index===3?"disabled":""}>↓</button></li>`;
+  }).join("");
+}
+const roomObjects = [
+  {id:"notes", icon:"📓", name:"桌上筆記", message:"筆記寫著：「第三枚印記已放入球桿袋的側袋。」"},
+  {id:"bag", icon:"🏌️", name:"球桿袋", message:"你在側袋裡找到一枚印記，並帶走了它。"},
+  {id:"clock", icon:"🕰️", name:"掛鐘", message:"掛鐘停在午後三點，背面沒有藏東西。"},
+  {id:"drawer", icon:"🗄️", name:"抽屜", message:"抽屜裡只有幾張空白的記錄卡。"}
+];
+const directions = ["北","東","南","西"];
+function renderTask() {
+  const task = document.querySelector("#task");
+  switch (game.step) {
+    case 0:
+      task.innerHTML = `<div class="clue"><p class="label">歷史檔案 · 示範資料，待查證</p><p>舊球場的成立年份記為<strong>民國 50 年</strong>。檔案盒的鎖使用四位數西元年份。</p></div>${entry("西元年份",true)}`;
+      verifyInput("1961");
+      break;
+    case 1:
+      task.innerHTML = `<p>依照原圖還原地景。點選任意兩塊碎片交換位置。</p>
+        <details class="reference"><summary>查看拼圖原圖</summary><canvas id="reference" width="480" height="480" role="img" aria-label="示範地景，日輪在右上，池塘在中央，步道向右下延伸"></canvas></details>
+        <div id="tiles" class="tile-board" aria-label="九宮格拼圖"></div><button class="primary" id="check">確認拼圖</button>`;
+      const canvas = document.querySelector("#reference");
+      drawLandscape(canvas);
+      landscape = canvas.toDataURL();
+      puzzleBoard();
+      document.querySelector("#tiles").onclick = event => {
+        const target = event.target.closest("[data-tile]");
+        if (!target) return;
+        const index = Number(target.dataset.tile);
+        if (selectedTile === null) selectedTile = index;
+        else {
+          [game.puzzle[selectedTile],game.puzzle[index]] = [game.puzzle[index],game.puzzle[selectedTile]];
+          selectedTile = null;
+          save();
+        }
+        puzzleBoard();
+        document.querySelector(`[data-tile="${index}"]`).focus({preventScroll:true});
+        say(selectedTile === null ? "" : "已選取碎片，請再選一塊交換。");
+      };
+      document.querySelector("#check").onclick = () => game.puzzle.every((piece,index) => piece===index) ? advance() : say("還有碎片放錯位置。");
+      break;
+    case 2:
+      task.innerHTML = `<p>點選研究室裡的物件，找出藏起來的第三枚印記。</p>
+        <div class="room choices">${roomObjects.map(item => `<button type="button" class="object" data-object="${item.id}"><span aria-hidden="true">${item.icon}</span>${item.name}</button>`).join("")}</div>
+        <div class="actions"><button class="primary" id="check" ${game.visited.includes("bag")?"":"disabled"}>帶走印記</button></div>`;
+      for (const object of task.querySelectorAll("[data-object]")) object.onclick = () => {
+        const item = roomObjects.find(row => row.id === object.dataset.object);
+        if (!game.visited.includes(item.id)) game.visited.push(item.id);
+        save();
+        say(item.message);
+        if (item.id === "bag") document.querySelector("#check").disabled = false;
+      };
+      document.querySelector("#check").onclick = advance;
+      break;
+    case 3:
+      task.innerHTML = `<div class="clue"><p class="label">歷史檔案 · 示範資料，待查證</p><p>用每張卡片旁的按鈕，將事件從最早排到最晚。</p></div>
+        <ol id="order" class="order"></ol><div class="actions"><button class="primary" id="check">確認順序</button></div>`;
+      renderOrder();
+      document.querySelector("#order").onclick = event => {
+        const button = event.target.closest("[data-move]");
+        if (!button) return;
+        const from = game.order.indexOf(button.dataset.id);
+        const to = from + Number(button.dataset.move);
+        [game.order[from],game.order[to]] = [game.order[to],game.order[from]];
+        save();
+        renderOrder();
+        const movedRow = document.querySelector("#order").children[to];
+        (movedRow.querySelector(`[data-move="${button.dataset.move}"]:enabled`) || movedRow.querySelector("button:enabled")).focus();
+        say("");
+      };
+      document.querySelector("#check").onclick = () => archive.every((row,index) => row.id===game.order[index]) ? advance() : say("時間線還沒對上，請重新看看年代。");
+      break;
+    case 4:
+      task.innerHTML = `<div class="clue"><p class="label">示範地圖 · 僅供解謎</p><p>北方在上。每次移動一格，依序走過<strong>入口、湖畔、觀景台、林道、樹屋</strong>。輸入四次移動的方向。</p></div>
+        <div class="map" aria-label="示範地圖，由上到下、由左到右排列">${["草地","觀景台","林道","入口","湖畔","樹屋","溪谷","空地","坡地"].map((label,index) => `<div class="${index>=1&&index<=5?"waypoint":""}">${label}</div>`).join("")}</div>
+        <div class="directions">${directions.map(direction => `<button type="button" data-dir="${direction}">${direction}</button>`).join("")}</div>
+        <p id="route" class="hint-note" aria-live="polite"></p><div class="actions"><button id="clear" type="button">清除方向</button><button id="check" class="primary" type="button">解鎖</button></div>`;
+      const route = () => { document.querySelector("#route").textContent = `方向 ${game.directions.length}/4 · ${game.directions.join("、")}`; };
+      route();
+      for (const button of task.querySelectorAll("[data-dir]")) button.onclick = () => {
+        if (game.directions.length === 4) { say("已輸入四步。可以解鎖或清除後重來。"); return; }
+        game.directions.push(button.dataset.dir);save();route();say("");
+      };
+      document.querySelector("#clear").onclick = () => { game.directions=[];save();route();say(""); };
+      document.querySelector("#check").onclick = () => game.directions.join("") === "東北東南" ? advance() : say("方向鎖沒有打開，請對照地圖。");
+      break;
+    case 5:
+      task.innerHTML = `<p>觀察鳥的身體顏色與眼睛附近的紋路，選出相符的鳥類。</p>
+        <canvas class="bird" id="bird" width="320" height="170" role="img" aria-label="示意鳥，黃色身體，眼睛附近有向後延伸的黑色帶紋"></canvas>
+        <div class="clue"><p class="label">觀察手冊 · 圖像示意</p><p>黃鸝：黃身，黑色過眼帶。<br>白頭翁：頭上有白斑。<br>小白鷺：白身，細長腳。<br>大冠鷲：褐色猛禽，腹部有斑點。</p></div>
+        <div class="choices">${["白頭翁","大冠鷲","黃鸝","小白鷺"].map(name => `<button type="button" data-bird="${name}">${name}</button>`).join("")}</div>`;
+      drawBird();
+      for (const button of task.querySelectorAll("[data-bird]")) button.onclick = () =>
+        button.dataset.bird === "黃鸝" ? advance() : say("再比對身體顏色和眼帶。");
+      break;
+    case 6:
+      task.innerHTML = `<p class="treasure" aria-hidden="true">🔒</p><div class="clue"><p>把六枚時光印記依關卡順序輸入寶盒。字母可在畫面上方找到。</p></div>${entry("六個英文字母")}`;
+      verifyInput(seals.join(""));
+      break;
+  }
+}
+function showHint() {
+  if (!game.hints.includes(game.step)) {
+    game.hints.push(game.step);
+    save();
+    document.querySelector("#score").textContent = score();
+  }
+  document.querySelector("#hint").textContent = "提示已開啟";
+  document.querySelector("#hint-message").textContent = stages[game.step].hint;
+}
+function resultScreen() {
+  app.innerHTML = `<section class="card"><p class="treasure" aria-hidden="true">🔓</p><p class="eyebrow">時光寶盒已開啟</p>
+    <h1 tabindex="-1">任務完成</h1><p class="identity" id="identity"></p>
+    <p>盒裡藏著一張留給未來的便條：「記住這片土地走過的路，也為下一個造訪的人守護它。」</p>
+    <div class="summary"><div>通關成績<strong>${score()} / 100</strong></div><div>完成時間<strong>${timeText()}</strong></div></div>
+    <p class="muted">六關完成，並開啟最終寶盒。已使用 ${game.hints.length} 次提示，共扣 ${game.hints.length*5} 分。</p></section>`;
+  document.querySelector("#identity").textContent = [game.className,game.team].filter(Boolean).join(" · ");
+}
+function render() {
+  restart.hidden = !game;
+  if (!game) { startScreen(); return; }
+  if (game.step === 7) { resultScreen(); return; }
+  const stage = stages[game.step];
+  app.innerHTML = `<div class="stats"><div class="stat"><small>用時</small><strong id="clock"></strong></div>
+    <div class="stat"><small>分數</small><strong id="score">${score()}</strong></div>
+    <div class="stat"><small>印記</small><strong>${game.step} / 6</strong></div></div>
+    <ol class="nav" aria-label="時光印記">${seals.map((letter,index) => `<li class="seal ${index<game.step?"done":""}" ${index===game.step?'aria-current="step"':""} aria-label="第 ${index+1} 關${index<game.step?"，印記 "+letter:""}">${index<game.step?letter:index+1}</li>`).join("")}</ol>
+    <section class="card"><p class="eyebrow">${game.step<6?`第 ${game.step+1} 關 · ${stage.type}`:stage.type}</p>
+    <h1 tabindex="-1">${stage.title}</h1><div id="task"></div><p class="feedback" id="feedback" role="status"></p>
+    <div class="actions"><button id="hint" type="button">${game.hints.includes(game.step)?"提示已開啟":"開啟提示（扣 5 分）"}</button></div>
+    <p id="hint-message" class="hint-note" role="status">${game.hints.includes(game.step)?stage.hint:""}</p></section>`;
+  document.querySelector("#hint").onclick = showHint;
+  renderTask();
+  updateClock();
+}
+restart.onclick = () => {
+  if (!window.confirm("重新開始會清除這一隊的進度與成績。確定嗎？")) return;
+  game = null;
+  selectedTile = null;
+  save();
+  render();
+  focusHeading();
+};
+render();
+setInterval(updateClock,250);
+</script>
+</body>
+</html>
+
